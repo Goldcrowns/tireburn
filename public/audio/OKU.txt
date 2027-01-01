@@ -1,9 +1,0 @@
-engine-idle.mp3
-engine-acceleration.mp3
-engine-deceleration.mp3
-tire-roll.mp3
-tire-skid.mp3
-horn.mp3
-collision.mp3
-exhaust.mp3 (isteğe bağlı)
-nos.mp3 (isteğe bağlı)
